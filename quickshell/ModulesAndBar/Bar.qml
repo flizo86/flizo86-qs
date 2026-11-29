@@ -11,5 +11,5 @@ PanelWindow {
 Text {
     anchors.centerIn: parent
     text: "Hello!"
-}
+    }
 }
