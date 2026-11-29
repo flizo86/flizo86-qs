@@ -8,8 +8,14 @@ PanelWindow {
         left: true
     }
 
+    implicitHeight: 30
+    color: "transparent"
+
 Text {
     anchors.centerIn: parent
     text: "Hello!"
+    color: "White"
+    font.pixelSize: 20
+    
     }
 }
